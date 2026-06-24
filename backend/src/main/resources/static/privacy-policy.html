@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad — HookFlow</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1a1a2e;
+            background: linear-gradient(135deg, #0f0c29 0%, #1a1a2e 50%, #16213e 100%);
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.97);
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid #e8e8f0;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: #1a1a2e;
+        }
+
+        .last-updated {
+            color: #6b7280;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            margin: 2rem 0 0.75rem;
+            color: #16213e;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #e8e8f0;
+        }
+
+        p,
+        li {
+            color: #374151;
+            margin-bottom: 0.75rem;
+        }
+
+        ul {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #f0f0ff, #ede9fe);
+            border-left: 4px solid #667eea;
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1rem 0;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid #e8e8f0;
+            text-align: center;
+            color: #9ca3af;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <div class="logo-icon">⚡</div>
+            <span class="logo-text">HookFlow</span>
+        </div>
+
+        <h1>Política de Privacidad</h1>
+        <p class="last-updated">Última actualización: 24 de junio de 2026</p>
+
+        <div class="highlight">
+            <p><strong>Resumen:</strong> HookFlow procesa comentarios de Instagram para automatizar respuestas. Solo
+                accedemos a los datos estrictamente necesarios y no compartimos información con terceros.</p>
+        </div>
+
+        <h2>1. Información que recopilamos</h2>
+        <p>HookFlow recopila y procesa la siguiente información a través de la API de Instagram (Meta Graph API):</p>
+        <ul>
+            <li><strong>Comentarios de Instagram:</strong> Texto del comentario, identificador del comentario e
+                identificador del post asociado.</li>
+            <li><strong>Información del autor del comentario:</strong> Nombre de usuario de Instagram e identificador de
+                usuario de Instagram.</li>
+            <li><strong>Información de la cuenta Business:</strong> Identificador de la cuenta de Instagram Business
+                vinculada y datos del perfil público.</li>
+        </ul>
+
+        <h2>2. Cómo utilizamos la información</h2>
+        <p>La información recopilada se utiliza exclusivamente para:</p>
+        <ul>
+            <li>Recibir y procesar notificaciones de webhook de nuevos comentarios en publicaciones de Instagram.</li>
+            <li>Aplicar reglas de automatización configuradas por el propietario de la cuenta para responder
+                automáticamente a comentarios.</li>
+            <li>Mostrar estadísticas internas de uso al propietario de la cuenta.</li>
+        </ul>
+
+        <h2>3. Almacenamiento de datos</h2>
+        <p>Los datos se almacenan en bases de datos seguras con las siguientes características:</p>
+        <ul>
+            <li>Los datos se almacenan en servidores protegidos con acceso restringido.</li>
+            <li>Los tokens de acceso se almacenan de forma segura y nunca se exponen públicamente.</li>
+            <li>Los datos de comentarios se retienen únicamente mientras sea necesario para proporcionar el servicio.
+            </li>
+        </ul>
+
+        <h2>4. Compartición de datos con terceros</h2>
+        <div class="highlight">
+            <p><strong>No compartimos, vendemos ni transferimos datos personales a terceros.</strong> Los datos solo se
+                procesan dentro de la plataforma HookFlow para cumplir las funcionalidades descritas.</p>
+        </div>
+
+        <h2>5. Integración con Meta (Facebook/Instagram)</h2>
+        <p>HookFlow utiliza la API Graph de Meta para funcionar. Al vincular tu cuenta de Instagram Business:</p>
+        <ul>
+            <li>Aceptas los <a href="https://developers.facebook.com/terms/" target="_blank">Términos de la Plataforma
+                    de Meta</a>.</li>
+            <li>Puedes revocar el acceso en cualquier momento desde la configuración de Instagram (<em>Configuración →
+                    Aplicaciones y sitios web</em>).</li>
+            <li>Los datos se procesan conforme a la <a href="https://www.facebook.com/privacy/policy/"
+                    target="_blank">Política de Privacidad de Meta</a>.</li>
+        </ul>
+
+        <h2>6. Eliminación de datos</h2>
+        <p>Puedes solicitar la eliminación de todos tus datos en cualquier momento:</p>
+        <ul>
+            <li>Contactando con nosotros a través del correo electrónico indicado más abajo.</li>
+            <li>Revocando el acceso de la app desde la configuración de tu cuenta de Instagram.</li>
+            <li>Meta también puede enviar solicitudes de eliminación de datos que procesamos automáticamente.</li>
+        </ul>
+        <p>Los datos se eliminarán en un plazo máximo de 30 días desde la solicitud.</p>
+
+        <h2>7. Derechos del usuario</h2>
+        <p>Como usuario, tienes derecho a:</p>
+        <ul>
+            <li><strong>Acceso:</strong> Solicitar una copia de los datos que tenemos sobre ti.</li>
+            <li><strong>Rectificación:</strong> Solicitar la corrección de datos inexactos.</li>
+            <li><strong>Supresión:</strong> Solicitar la eliminación de tus datos.</li>
+            <li><strong>Portabilidad:</strong> Recibir tus datos en un formato estructurado.</li>
+            <li><strong>Oposición:</strong> Oponerte al procesamiento de tus datos.</li>
+        </ul>
+
+        <h2>8. Seguridad</h2>
+        <p>Implementamos medidas de seguridad técnicas y organizativas, incluyendo:</p>
+        <ul>
+            <li>Validación de firmas HMAC-SHA256 en todos los webhooks recibidos de Meta.</li>
+            <li>Comunicaciones cifradas mediante HTTPS/TLS.</li>
+            <li>Tokens de acceso almacenados de forma segura con acceso restringido.</li>
+        </ul>
+
+        <h2>9. Cambios en esta política</h2>
+        <p>Nos reservamos el derecho de actualizar esta política de privacidad. Cualquier cambio será publicado en esta
+            misma página con la fecha de actualización correspondiente.</p>
+
+        <h2>10. Contacto</h2>
+        <p>Para cualquier consulta relacionada con la privacidad de tus datos, puedes contactarnos en:</p>
+        <div class="highlight">
+            <p>📧 <strong>Email:</strong> <a href="mailto:anna.arenas2004@gmail.com">privacy@hookflow.app</a></p>
+            <p>🏢 <strong>Aplicación:</strong> HookFlow</p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 HookFlow. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</body>
+
+</html>

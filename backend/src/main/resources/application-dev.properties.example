@@ -1,0 +1,10 @@
+# Copy to application-dev.properties and fill in your local values.
+# Run with: SPRING_PROFILES_ACTIVE=dev  (or -Dspring.profiles.active=dev)
+
+spring.datasource.password=x#1Dc9lC5Y31
+
+instagram.api.token=YOUR_INSTAGRAM_ACCESS_TOKEN
+meta.app.secret=YOUR_META_APP_SECRET
+meta.webhook.verify-token=YOUR_WEBHOOK_VERIFY_TOKEN
+
+spring.jpa.show-sql=true
